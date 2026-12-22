@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mazinnagy55-rgb.github.io/kahraman/sitemap.xml
