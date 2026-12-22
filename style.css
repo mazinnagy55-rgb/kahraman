@@ -26,7 +26,7 @@ a{color:inherit}
 .icon{padding:8px 12px;background:transparent;color:var(--ink);border:1px solid var(--line)}
 #menu{display:none}
 @media(max-width:760px){#menu{display:block}.top nav{display:none;position:absolute;top:100%;inset-inline:0;background:var(--card);flex-direction:column;padding:14px 20px;border-bottom:1px solid var(--line)}.top nav.open{display:flex}}
-.hero{background:linear-gradient(rgba(40,24,8,.5),rgba(40,24,8,.72)),url(img/hero.jpg) center/cover;color:#fff8e1;text-align:center;padding:48px 0 90px;clip-path:polygon(0 0,100% 0,100% calc(100% - 40px),50% 100%,0 calc(100% - 40px))}
+.hero{background:linear-gradient(rgba(40,24,8,.5),rgba(40,24,8,.72)),url(hero.jpg) center/cover;color:#fff8e1;text-align:center;padding:48px 0 90px;clip-path:polygon(0 0,100% 0,100% calc(100% - 40px),50% 100%,0 calc(100% - 40px))}
 .hero .logo{width:180px;border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .hero h1{font-size:clamp(2rem,6vw,3.4rem);margin:22px auto 8px;max-width:20ch}
 .hero p{margin:0 auto 22px;max-width:40ch}

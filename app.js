@@ -23,12 +23,12 @@ document.querySelectorAll(".rv").forEach(el=>io?io.observe(el):el.classList.add(
 if($("list")){
 const PHONE="201118590775";
 const P=[
-{n:"عسل صدر جبل",s:"500 جرام",p:300,img:"img/jar.jpg"},
-{n:"عسل برسيم",s:"500 جرام",p:300,img:"img/jar.jpg"},
-{n:"عسل حبة البركة",s:"500 جرام",p:300,img:"img/jar.jpg"},
-{n:"عسل موالح",s:"500 جرام",p:300,img:"img/jar.jpg"},
-{n:"عسل كشميري",s:"500 جرام",p:300,img:"img/jar.jpg"},
-{n:"شمع عسل",s:"1000 جرام",p:900,img:"img/wax.jpg"}];
+{n:"عسل صدر جبل",s:"500 جرام",p:300,img:"jar.jpg"},
+{n:"عسل برسيم",s:"500 جرام",p:300,img:"jar.jpg"},
+{n:"عسل حبة البركة",s:"500 جرام",p:300,img:"jar.jpg"},
+{n:"عسل موالح",s:"500 جرام",p:300,img:"jar.jpg"},
+{n:"عسل كشميري",s:"500 جرام",p:300,img:"jar.jpg"},
+{n:"شمع عسل",s:"1000 جرام",p:900,img:"wax.jpg"}];
 let c={};try{c=JSON.parse(localStorage.getItem("cart3"))||{}}catch(e){}
 $("list").innerHTML=P.map((p,i)=>`<article class="p rv"><img class="pic" loading="lazy" src="${p.img}" alt="${p.n} ${p.s}" data-open="${i}"><h3>${p.n}</h3><div class="sz">${p.s}</div><div class="price">${p.p} ج.م</div><div class="acts"><button class="gold" data-i="${i}" data-d="1">أضف للسلة</button><button class="icon" data-open="${i}">التفاصيل</button></div></article>`).join("");
 document.querySelectorAll("#list .rv").forEach(el=>io?io.observe(el):el.classList.add("in"));
